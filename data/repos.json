@@ -3,7 +3,7 @@
   "name": "northwind-backend-spring",
   "description": "Northwind REST-API – Customer, Category & Order. Spring Boot / JPA / PostgreSQL",
   "url": "https://github.com/Giankp007/northwind-backend-spring",
-  "stargazerCount": 0,
+  "stargazerCount": 1,
   "forkCount": 0,
   "pushedAt": "2026-06-11T21:09:08Z",
   "primaryLanguage": {
@@ -55,7 +55,7 @@
   "url": "https://github.com/Giankp007/cloudnova",
   "stargazerCount": 0,
   "forkCount": 0,
-  "pushedAt": "2026-11-04T10:51:07Z",
+  "pushedAt": "2026-11-28T13:43:24Z",
   "primaryLanguage": {
    "name": "JavaScript",
    "color": "#f1e05a"
