@@ -278,10 +278,13 @@ def hero():
 
     # ohne ABOUT-Satz rutscht der Textblock nach unten, damit er mittig steht
     dy = 22 if not C.ABOUT.strip() else 0
+    if not C.STATUS.strip():
+        dy -= 14  # ohne Statuszeile wieder etwas höher, sonst sitzt der Name zu tief
 
     # Status als ruhige Zeile: keine Pille, kein Punkt
-    b.append(f'<g{anim("fade", t + .1)}>'
-             + text(tx, 82 + dy, C.STATUS.upper(), "b", 12, SAGE, ' letter-spacing="2.4"') + "</g>")
+    if C.STATUS.strip():
+        b.append(f'<g{anim("fade", t + .1)}>'
+                 + text(tx, 82 + dy, C.STATUS.upper(), "b", 12, SAGE, ' letter-spacing="2.4"') + "</g>")
 
     # Name: Wort für Wort, darüber ein langsamer Glanz (SMIL gradientTransform)
     size, y = 66, 152 + dy

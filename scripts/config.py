@@ -3,7 +3,7 @@
 USER = "Giankp007"
 
 NAME = "Gian Kappeler"
-STATUS = "Offen für ein IT-Praktikum"
+STATUS = ""  # optionale Zeile über dem Namen; leer = keine
 ROLE = "Informatiker EFZ in Ausbildung · Quereinsteiger aus der Logistik"
 ABOUT = ""  # optionaler Satz unter der Rolle; leer = keiner
 PORTRAIT = "assets/portrait-src.jpg"  # Ausschnitt quadratisch, Gesicht mittig; "" = Hero ohne Bild
@@ -19,7 +19,7 @@ TILES = [
      "text": "Reise durch die KI-Welt", "link": "kapprompt.ch",
      "url": "https://kapprompt.ch", "accent": "#4E8465"},
     {"file": "tile-linkedin", "kicker": "KONTAKT", "title": "LinkedIn",
-     "text": "Vernetzen oder Praktikum anfragen", "link": "linkedin.com/in/gian-kappeler",
+     "text": "Vernetzen und austauschen", "link": "linkedin.com/in/gian-kappeler",
      "url": "https://www.linkedin.com/in/gian-kappeler-b34154416", "accent": "#1D4432"},
 ]
 
